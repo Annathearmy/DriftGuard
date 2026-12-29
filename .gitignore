@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+env/
+.conda/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+outputs/
+data/raw/
+data/processed/
+data/synthetic/*.csv
+data/synthetic/*.json
+mlruns/

@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/driftguard/__init__.py
+src/driftguard.egg-info/PKG-INFO
+src/driftguard.egg-info/SOURCES.txt
+src/driftguard.egg-info/dependency_links.txt
+src/driftguard.egg-info/requires.txt
+src/driftguard.egg-info/top_level.txt
+src/driftguard/data/__init__.py
+src/driftguard/data/synthetic.py
+tests/test_synthetic.py
