@@ -1,0 +1,25 @@
+{
+  "description": "Synthetic multivariate stream; not real industrial sensor data.",
+  "drift_type": "abrupt",
+  "n_samples": 6000,
+  "n_features": 4,
+  "seed": 42,
+  "anomaly_count": 60,
+  "anomaly_fraction_requested": 0.01,
+  "feature_names": [
+    "sensor_1",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4"
+  ],
+  "drift_events": [
+    {
+      "drift_type": "abrupt",
+      "start": 2000,
+      "end": 2000,
+      "from_state": 0,
+      "to_state": 1
+    }
+  ],
+  "label_usage_warning": "anomaly_label and regime_id are ground truth for evaluation only; do not feed them into detectors or updates."
+}
