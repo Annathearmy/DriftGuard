@@ -1,0 +1,24 @@
+{
+  "input_csv": "data/synthetic/abrupt_seed_42.csv",
+  "scaler_path": "artifacts/autoencoder/abrupt_seed_42_scaler.npz",
+  "ae_checkpoint_path": "artifacts/autoencoder/abrupt_seed_42_checkpoint.pt",
+  "if_checkpoint_path": "artifacts/model_comparison/abrupt_seed_42_if_checkpoint.joblib",
+  "calibration_window": {
+    "start_inclusive": 1200,
+    "end_inclusive": 1499,
+    "n_observations": 300
+  },
+  "quantile": 0.99,
+  "quantile_method": "linear",
+  "isolation_forest_threshold": 0.5643078961324174,
+  "autoencoder_threshold": 1.6645769476890542,
+  "environment": {
+    "python_executable": "D:\\Installed_softwares\\envs\\driftlab\\python.exe",
+    "python_version": "3.11.18",
+    "torch_version": "2.16.0+cpu",
+    "sklearn_version": "1.9.1",
+    "numpy_version": "2.4.6",
+    "pandas_version": "3.1.2"
+  },
+  "integrity_note": "Both thresholds calculated separately on unfiltered calibration window (1200-1499). anomaly_label and regime_id were not used for training, scoring, or calibration."
+}
