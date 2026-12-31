@@ -1,0 +1,75 @@
+{
+  "input_csv": "data/synthetic/abrupt_seed_42.csv",
+  "metadata_json": "data/synthetic/abrupt_seed_42_metadata.json",
+  "drift_type": "abrupt",
+  "feature_names": [
+    "sensor_1",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4"
+  ],
+  "architecture": {
+    "input_dim": 4,
+    "hidden_dim": 8,
+    "latent_dim": 2
+  },
+  "training_config": {
+    "epochs": 100,
+    "batch_size": 64,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "loss": "MSELoss",
+    "device": "cpu",
+    "seed": 42,
+    "shuffle_train_loader": true,
+    "early_stopping": false
+  },
+  "split_boundaries": {
+    "train_start": 0,
+    "train_end_inclusive": 1199,
+    "calibration_start": 1200,
+    "calibration_end_inclusive": 1499,
+    "pre_drift_eval_start": 1500,
+    "pre_drift_eval_end_inclusive": 1999,
+    "post_drift_eval_start": 2000,
+    "post_drift_eval_end_inclusive": 5999,
+    "drift_start": 2000,
+    "drift_end": 2000
+  },
+  "training_anomaly_count_diagnostic": 12,
+  "scaler_path": "artifacts/autoencoder/abrupt_seed_42_scaler.npz",
+  "checkpoint_path": "artifacts/autoencoder/abrupt_seed_42_checkpoint.pt",
+  "scaler_params": {
+    "mean": [
+      0.0002954323082500032,
+      0.02408729793908333,
+      -0.05569019072216667,
+      -0.015865621842666672
+    ],
+    "scale": [
+      1.0175476723613825,
+      1.1088664363490761,
+      1.0496088393969265,
+      1.0737202441221612
+    ],
+    "var": [
+      1.0354032655280676,
+      1.2295847736614995,
+      1.1016787157401629,
+      1.1528751626377531
+    ],
+    "n_samples_seen": 1200
+  },
+  "initial_train_loss": 1.0186982361475627,
+  "final_train_loss": 0.38916778087615966,
+  "min_train_loss": 0.38916778087615966,
+  "environment": {
+    "python_executable": "D:\\Installed_softwares\\envs\\driftlab\\python.exe",
+    "python_version": "3.11.18",
+    "torch_version": "2.16.0+cpu",
+    "sklearn_version": "1.9.1",
+    "numpy_version": "2.4.6",
+    "pandas_version": "3.1.2"
+  },
+  "integrity_note": "anomaly_label and regime_id were excluded from scaling and training. Training anomalies were not removed. Calibration and evaluation windows were untouched."
+}
