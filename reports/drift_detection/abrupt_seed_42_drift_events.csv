@@ -1,0 +1,9 @@
+detector,sensor,time_index,event_type
+ADWIN,sensor_1,2047,drift_detected
+ADWIN,sensor_2,2047,drift_detected
+ADWIN,sensor_3,2047,drift_detected
+ADWIN,sensor_4,2079,drift_detected
+PageHinkley,sensor_3,2137,drift_detected
+PageHinkley,sensor_4,2150,drift_detected
+PageHinkley,sensor_2,2166,drift_detected
+PageHinkley,sensor_1,2179,drift_detected

@@ -1,0 +1,3 @@
+detector,drift_start,total_events,pre_drift_false_alarms,post_drift_detections,first_system_detection,first_post_drift_detection,detection_delay,drift_missed,n_sensors_detecting_drift,sensors_detecting_drift
+ADWIN,2000,4,0,4,2047,2047,47,False,4,"sensor_1,sensor_2,sensor_3,sensor_4"
+PageHinkley,2000,4,0,4,2137,2137,137,False,4,"sensor_1,sensor_2,sensor_3,sensor_4"
