@@ -1,0 +1,50 @@
+{
+  "input_csv": "data/synthetic/abrupt_seed_42.csv",
+  "metadata_json": "data/synthetic/abrupt_seed_42_metadata.json",
+  "scaler_path": "artifacts/autoencoder/abrupt_seed_42_scaler.npz",
+  "feature_names": [
+    "sensor_1",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4"
+  ],
+  "transformation": "u = 0.5 + arctan(z) / pi",
+  "transformation_range": "(0, 1)",
+  "detectors": {
+    "ADWIN": {
+      "class": "river.drift.ADWIN",
+      "n_instances": 4,
+      "effective_params": {
+        "delta": 0.002,
+        "clock": 32,
+        "max_buckets": 5,
+        "min_window_length": 5,
+        "grace_period": 10
+      }
+    },
+    "PageHinkley": {
+      "class": "river.drift.PageHinkley",
+      "n_instances": 4,
+      "effective_params": {
+        "min_instances": 30,
+        "delta": 0.005,
+        "threshold": 50.0,
+        "alpha": 0.9999,
+        "mode": "both"
+      }
+    }
+  },
+  "drift_boundary_post_hoc": {
+    "start": 2000,
+    "end": 2000
+  },
+  "environment": {
+    "python_executable": "D:\\Installed_softwares\\envs\\driftlab\\python.exe",
+    "python_version": "3.11.18",
+    "river_version": "0.28.0",
+    "sklearn_version": "1.9.1",
+    "numpy_version": "2.4.6",
+    "pandas_version": "3.1.2"
+  },
+  "integrity_note": "anomaly_label and regime_id were never used. Anomalies were not removed. Metadata drift boundary was read strictly after streaming detection completed."
+}
