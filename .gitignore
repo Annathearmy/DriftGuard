@@ -12,5 +12,6 @@ outputs/
 data/raw/
 data/processed/
 data/synthetic/*.csv
-data/synthetic/*.json
 mlruns/
+.env
+*.log
